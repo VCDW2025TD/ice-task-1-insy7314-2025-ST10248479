@@ -1,0 +1,4 @@
+1.	SSL/TLS are both encryption protocols that secure communication on the internet. TLS is more modern and offers enhanced security features like stronger encryption, better authentication and key exchanges. SSL is the older version that has been deprecated and is less secure.  
+2.	HTTPS is more secure than HTTP as it encrypts data using TLS to protect the information from being intercepted. It also ensures data integrity and provides server authentication. 
+3.	The risks of not using SSL in web application involve a higher risk of data interception. Without SSL, the data being shared within websites are vulnerable to data interception and being viewed by anyone from the general public.
+4.	Yes, there have been real-world incidents involving a missing or misconfigured SSL. An example of an incident would be man-in-the-middle attacks where a large percentage of SSL connections to major websites can be tampered with by fake SSL certificates. 
